@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796913191609,
+      "tag": "0000_create_community_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796913524642,
+      "tag": "0001_create_lake_admin_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796913538847,
+      "tag": "0002_split_admin_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796913544179,
+      "tag": "0003_seed_lakes_species_tackle",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796913573002,
+      "tag": "0004_create_lake_stock",
+      "breakpoints": true
+    }
+  ]
+}
